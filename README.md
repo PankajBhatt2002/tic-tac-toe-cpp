@@ -17,7 +17,7 @@ A console-based Tic Tac Toe game implemented in C++.
 
 Compile using:
 
-g++ main.cpp -o game
+g++ game.cpp -o game
 
 Run using:
 
